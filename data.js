@@ -1,5 +1,5 @@
 window.__RADAR__ = {
-  "generated_at": "2026-12-03T12:07:51+00:00",
+  "generated_at": "2026-12-04T04:55:00+00:00",
   "demo": false,
   "profile": {
     "company": "Portfolio",
@@ -20,6 +20,57 @@ window.__RADAR__ = {
     "retender_note": "Təkrar tender radarı: etender müqavilənin bitmə tarixi (expireDate) minus retender_lead_days = sifarişçinin növbəti alışı elan edə biləcəyi pəncərə. Ehtimal deyil, tarix qaydasıdır."
   },
   "tenders": [
+    {
+      "id": "a5a2778361a7",
+      "title": "“Azneft” İstehsalat Birliyinin “NKB-lərin (Nasos-Kompressor Borularının) Diaqnostikası, Təmiri və Bərpası Xidmətlərinin Göstərilməsi” olan tələbatını təmin etmək məqsədi ilə “İki Zərf” və “Bağlı Zərf” prinsipləri ilə 11178ATXM-26 saylı açıq satınalma müsabiqəsi",
+      "url": "https://socar.az/mediafiles/procurements/satinalma-elanlari/az/11178ATXM-26-_Elan_-_NKB-l%C9%99rin_Nasos-Kompressor_Borular%C4%B1n%C4%B1n_Diaqnostikas%C4%B1_T%C9%99miri_v%C9%99_B%C9%99rpas%C4%B1_Xidm%C9%99tl%C9%99rinin_G%C3%B6st%C9%99rilm%C9%99si_AZ.doc",
+      "source_id": "socar_tenders",
+      "source": "SOCAR satınalma elanları",
+      "category": "direct_tender",
+      "buyer": "SOCAR",
+      "score": 52,
+      "tier": "WARM",
+      "reasons": [
+        "sector: kompressor, socar (+8)",
+        "equipment: nasos (+14)",
+        "procurement_stage: elan, satınalma (+16)",
+        "şirkət: SOCAR, Azneft (+14)"
+      ],
+      "keywords": [
+        "kompressor",
+        "socar"
+      ],
+      "companies": [
+        {
+          "name": "SOCAR",
+          "role": "soc"
+        },
+        {
+          "name": "Azneft",
+          "role": "soc"
+        }
+      ],
+      "contractors": [],
+      "action": "Tender sənədlərini endirin, vendor qeydiyyatını/pre-kvalifikasiyanı yoxlayın, son tarixi təqvimə yazın.",
+      "action_en": "Download the tender documents, check vendor registration / pre-qualification, put the deadline in the calendar.",
+      "source_en": "SOCAR procurement notices",
+      "deadline": null,
+      "published": null,
+      "first_seen": "2026-12-04T04:55:00+00:00",
+      "is_new": true,
+      "changes": [],
+      "demo": false,
+      "score10": 5,
+      "competition": "Orta (məhdud iştirakçı / vendor list)",
+      "strategic_value": "Yüksək",
+      "revenue_potential": "Naməlum (büdcə dərc olunmayıb)",
+      "competition_en": "Medium (limited bidders / vendor list)",
+      "strategic_value_en": "High",
+      "revenue_potential_en": "Unknown (budget not published)",
+      "segment": "Mechanical Equipment",
+      "signal_type": "Tender",
+      "zone": "opportunity"
+    },
     {
       "id": "24a1279c3dd4",
       "title": "Subsea 7 awarded Azerbaijan offshore contracts by BP Exploration - Oilfield Technology",
@@ -73,55 +124,6 @@ window.__RADAR__ = {
       "segment": "Layihə siqnalı",
       "signal_type": "Award",
       "zone": "intel"
-    },
-    {
-      "id": "1273896d12b0",
-      "title": "Award: İdarənin Xidməti ərazisində olan inzibati binaların,su anbarlarının, su təmizləyici qurğuların,hidrotexniki qurğuların və nasos stansiyaların cari təmiri üçün mal materialın alınması → \"HEBA COMPANY\" Məhdud Məsuliyyətli Cəmiyyəti",
-      "url": "https://etender.gov.az/main/competition/detail/356086",
-      "source_id": "etender_awards",
-      "source": "etender.gov.az bağlanmış müqavilələr (award)",
-      "category": "award",
-      "buyer": "Azərbaycan Dövlət Su Ehtiyatları Agentliyi Regional Su Meliorasiya Xidməti Publik Hüquqi Şəxsi Qarabağ Su Meliorasiya Sistemlərinin İstismarı İdarəsi",
-      "score": 40,
-      "tier": "WARM",
-      "reasons": [
-        "equipment: nasos (+14)",
-        "procurement_stage: award, tender (+16)",
-        "şirkət: ADSEA (Dövlət Su Ehtiyatları Agentliyi) (+10)"
-      ],
-      "keywords": [],
-      "companies": [
-        {
-          "name": "ADSEA (Dövlət Su Ehtiyatları Agentliyi)",
-          "role": "utility"
-        }
-      ],
-      "contractors": [],
-      "action": "Qalib şirkətlə əlaqə qurun: subpodrat / valve-actuator təchizatı imkanını yoxlayın, qiymət səviyyəsini gələcək tenderlər üçün qeyd edin.",
-      "action_en": "Contact the winner: check subcontract / valve-actuator supply, note the price level for future tenders.",
-      "source_en": "etender.gov.az concluded contracts (awards)",
-      "deadline": null,
-      "published": "2026-10-19",
-      "first_seen": "2026-10-19T06:16:20+00:00",
-      "is_new": false,
-      "changes": [],
-      "demo": false,
-      "score10": 4,
-      "competition": "Bağlanıb: qalib müəyyəndir",
-      "strategic_value": "Yüksək",
-      "revenue_potential": "Orta (91 443 AZN)",
-      "competition_en": "Closed: winner known",
-      "strategic_value_en": "High",
-      "revenue_potential_en": "Medium (91 443 AZN)",
-      "segment": "Mechanical Equipment",
-      "signal_type": "Award",
-      "zone": "intel",
-      "winner": "\"HEBA COMPANY\" Məhdud Məsuliyyətli Cəmiyyəti",
-      "contract_date": "2026-10-19",
-      "expire_date": "2026-12-31",
-      "tender_type": "Açıq Tender",
-      "budget_value": 91442.92,
-      "budget": "91 443 AZN"
     },
     {
       "id": "931b1481d6c8",
@@ -326,7 +328,7 @@ window.__RADAR__ = {
         "sector: absheron (+6)",
         "procurement_stage: construction (+12)",
         "şirkət: Azerenerji (+10)",
-        "Son tarixə 18 gün (+5)"
+        "Son tarixə 17 gün (+5)"
       ],
       "keywords": [
         "absheron"
@@ -411,9 +413,9 @@ window.__RADAR__ = {
       "zone": "news"
     },
     {
-      "id": "b6bbb97fbe9d",
-      "title": "Милли Меджлис ратифицировал контракт между SOCAR и ExxonMobil - Sia.az",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GQ2ZsZUN4d1l5bFNkUUIxR3BxRk5mcW5tNDdhM0JwdWo4WWowTHJZNFpaSmRtaDZ1QTdpLWNETFJNbWJ5aGVBUXFmOTJPSEdSZkIzN0VB?oc=5",
+      "id": "7df7203f5b59",
+      "title": "Милли Меджлис ратифицировал контракт между SOCAR и ExxonMobil - Report.az",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3Vqd3JqTE9jZS1ncDF0SnFtbzVVYmVEbEtZOWtiak9DUktWbTJpWWZWRmRPYkptX3M5UnZkUV9iYnRob0daTElNVlJwZVBibzdscnZROW1OdDZLWU1jckNPWmcwTTd5Um5IdDZTNnVLUFZwbE54LVFXSk9xVy1sUnZ5WE42QmE2NTBWQm80aW1Bd29ucDhVQWJmUExkUQ?oc=5",
       "source_id": "gn_az",
       "source": "Google News (RU dili, AZ): SOCAR tender / podrat",
       "category": "early_signal",
@@ -640,51 +642,6 @@ window.__RADAR__ = {
       "strategic_value_en": "Medium",
       "revenue_potential_en": "Potentially high (project level, budget unknown)",
       "segment": "Layihə siqnalı",
-      "signal_type": "Layihə xəbəri",
-      "zone": "news"
-    },
-    {
-      "id": "3bf8aa5fb5ac",
-      "title": "SOCAR, Turan Fibron Pipe plan local production of composite pipes - Trend News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55eWU4TU12VzNyM0xxOC16aGp5ZEUwNVBTZkM0al9lb1Uxb25FX2Y0eUJOX3U2bjJTS3pqbUxVZ3NqLVNmUG5tRVV5cW1LS2xtMjIwLWFMbw?oc=5",
-      "source_id": "gn_socar_group",
-      "source": "Google News: SOCAR qrupu və törəmələri",
-      "category": "early_signal",
-      "buyer": null,
-      "score": 30,
-      "tier": "WATCH",
-      "reasons": [
-        "sector: socar (+6)",
-        "equipment: pipes (+14)",
-        "şirkət: SOCAR (+10)"
-      ],
-      "keywords": [
-        "socar"
-      ],
-      "companies": [
-        {
-          "name": "SOCAR",
-          "role": "soc"
-        }
-      ],
-      "contractors": [],
-      "action": "Erkən siqnal: SOCAR layihəsinin EPC podratçısını müəyyən edib vendor list-ə müraciət edin.",
-      "action_en": "Early signal: identify the EPC contractor of the SOCAR project and apply for its vendor list.",
-      "source_en": "Google News: SOCAR group and affiliates",
-      "deadline": null,
-      "published": "2026-10-19",
-      "first_seen": "2026-10-19T06:16:20+00:00",
-      "is_new": false,
-      "changes": [],
-      "demo": false,
-      "score10": 3,
-      "competition": "Aşağı (erkən mərhələ, tender hələ elan olunmayıb)",
-      "strategic_value": "Orta",
-      "revenue_potential": "Potensial yüksək (layihə səviyyəsi, büdcə məlum deyil)",
-      "competition_en": "Low (early stage, no tender yet)",
-      "strategic_value_en": "Medium",
-      "revenue_potential_en": "Potentially high (project level, budget unknown)",
-      "segment": "Piping",
       "signal_type": "Layihə xəbəri",
       "zone": "news"
     },
@@ -1322,48 +1279,6 @@ window.__RADAR__ = {
       "zone": "news"
     },
     {
-      "id": "d15b2880db15",
-      "title": "“Qız Qalası su anbarından Magistral Suvarma Kanalının Tikintisi” layihəsi çərçivəsində Podratçı şirkətin seçilməsi",
-      "url": "https://adsea.gov.az/events/1910202615",
-      "source_id": "adsea_elanlar",
-      "source": "ADSEA elanları (satınalma, EOI)",
-      "category": "early_signal",
-      "buyer": "Dövlət Su Ehtiyatları Agentliyi",
-      "score": 26,
-      "tier": "WATCH",
-      "reasons": [
-        "procurement_stage: podratçı, podratçı şirkətin seçilməsi (+16)",
-        "şirkət: ADSEA (Dövlət Su Ehtiyatları Agentliyi) (+10)"
-      ],
-      "keywords": [],
-      "companies": [
-        {
-          "name": "ADSEA (Dövlət Su Ehtiyatları Agentliyi)",
-          "role": "utility"
-        }
-      ],
-      "contractors": [],
-      "action": "Erkən siqnal: ADSEA (Dövlət Su Ehtiyatları Agentliyi) layihəsinin EPC podratçısını müəyyən edib vendor list-ə müraciət edin.",
-      "action_en": "Early signal: identify the EPC contractor of the ADSEA (Dövlət Su Ehtiyatları Agentliyi) project and apply for its vendor list.",
-      "source_en": "ADSEA announcements (procurement, EOI)",
-      "deadline": null,
-      "published": "2026-10-19",
-      "first_seen": "2026-10-19T06:16:20+00:00",
-      "is_new": false,
-      "changes": [],
-      "demo": false,
-      "score10": 3,
-      "competition": "Aşağı (erkən mərhələ, tender hələ elan olunmayıb)",
-      "strategic_value": "Orta",
-      "revenue_potential": "Potensial yüksək (layihə səviyyəsi, büdcə məlum deyil)",
-      "competition_en": "Low (early stage, no tender yet)",
-      "strategic_value_en": "Medium",
-      "revenue_potential_en": "Potentially high (project level, budget unknown)",
-      "segment": "Layihə siqnalı",
-      "signal_type": "Layihə xəbəri",
-      "zone": "intel"
-    },
-    {
       "id": "5d0d000963ab",
       "title": "Enhancing structural monitoring and seismic engineering capabilities in the country",
       "url": "https://www.bp.com/en_az/azerbaijan/home/news/press-releases/Enhancing-structural-monitoring-and-seismic-engineering-capabilities-in-the-country.html",
@@ -1528,8 +1443,8 @@ window.__RADAR__ = {
       "id": "47535d172aab",
       "title": "Azerbaijan intensifies its European engagement at the EPC Summit - Euronews.com",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmpUd1B3T0RNck1LMWctbkMtSndfcGl5ZWZSVzk0eW5tTGdRb1luODBvYWlYZEFCRGpVRjBqQW5tYnZIZ3BCWlIwRXZJc3hlNWtPbFh0QkxKczBHUzhuejZ6MzE0QjBZSWo3emYyVXRXUjN6eUVRc0lFU19tLUM0M2szR21JX2tkZ1FWeXF0S3FJWHgzX3N0TVAxTWJJR20zekE?oc=5",
-      "source_id": "gn_epc",
-      "source": "Google News: Azerbaijan EPC / FEED",
+      "source_id": "gn_awards",
+      "source": "Google News: contract award / EPC / FEED (Azərbaycan, Xəzər)",
       "category": "early_signal",
       "buyer": null,
       "score": 18,
@@ -1545,49 +1460,10 @@ window.__RADAR__ = {
       "contractors": [],
       "action": "Erkən siqnal: layihənin EPC podratçısını müəyyən edin və vendor list-ə müraciət edin.",
       "action_en": "Early signal: identify the project's EPC contractor and apply for its vendor list.",
-      "source_en": "Google News: Azerbaijan EPC / FEED",
+      "source_en": "Google News: contract award / EPC / FEED (Azerbaijan, Caspian)",
       "deadline": null,
       "published": "2026-11-13",
       "first_seen": "2026-11-13T17:25:19+00:00",
-      "is_new": false,
-      "changes": [],
-      "demo": false,
-      "score10": 2,
-      "competition": "Aşağı (erkən mərhələ, tender hələ elan olunmayıb)",
-      "strategic_value": "Aşağı",
-      "revenue_potential": "Naməlum (büdcə dərc olunmayıb)",
-      "competition_en": "Low (early stage, no tender yet)",
-      "strategic_value_en": "Low",
-      "revenue_potential_en": "Unknown (budget not published)",
-      "segment": "Layihə siqnalı",
-      "signal_type": "Layihə xəbəri",
-      "zone": "intel"
-    },
-    {
-      "id": "a4c24c4d5234",
-      "title": "Dublin EPC summit offers new prospects for Azerbaijan — report by Trend’s special correspondent (VIDEO) - Trend News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mV3p0RUFxWTBYZWhrclBqUGJVNnFKMDNLNS1haWxJTWg5UTlXaks2Zlo4cUxFVVlHdW1KV0dkSTh3TndTZlZUSnRRMzlEVWtzdWlPUnNGbw?oc=5",
-      "source_id": "gn_epc",
-      "source": "Google News: Azerbaijan EPC / FEED",
-      "category": "early_signal",
-      "buyer": null,
-      "score": 18,
-      "tier": "INFO",
-      "reasons": [
-        "sector: epc (+6)",
-        "procurement_stage: epc (+12)"
-      ],
-      "keywords": [
-        "epc"
-      ],
-      "companies": [],
-      "contractors": [],
-      "action": "Erkən siqnal: layihənin EPC podratçısını müəyyən edin və vendor list-ə müraciət edin.",
-      "action_en": "Early signal: identify the project's EPC contractor and apply for its vendor list.",
-      "source_en": "Google News: Azerbaijan EPC / FEED",
-      "deadline": null,
-      "published": "2026-11-12",
-      "first_seen": "2026-11-12T17:47:12+00:00",
       "is_new": false,
       "changes": [],
       "demo": false,
@@ -1642,9 +1518,48 @@ window.__RADAR__ = {
       "zone": "intel"
     },
     {
-      "id": "e597c3c106aa",
-      "title": "Plenković: Azerbaijan-hosted EPC summit will be an important contribution to European cooperation – Exclusive - Report.az",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSlhjMF9GMWxxWUl0R2xsUmxWVnlQbmw1dzVxM0dERVppQ1lBdVZZNzFpdGpxUDFkaGx3Y0ZmMW4ybWZmR3FDRExRcll0VjlMSHhqUFNBNmRxeFQ3dDFkN0Myb25hV3ZtMTRaMzF0LW5ZLWVYN1g1cVBKTGRVMExQZzFaME5QU1k4M2wzNDVsWmxpNmZ0YkVxRGFQWnJHTDIxQmlLc015bXM5MXd1a3NfTVp3cWxIeGVIeHY5VVkwTzcybkR4TTAtN2dyU2xHWjktVjVJSHFFd3B3VGs?oc=5",
+      "id": "2cc4e7ae0160",
+      "title": "Dublin EPC Summit highlights Azerbaijan's growing role in European agenda - Report.az",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVjlkeUFHbGpicWJkdnFYUmpkY3BiSHlGTGZnOXJac1NBcVFHd2Y2LVlFS1g1OUw2eW1yaER3S3dBWFlSYktOS3ZHV0l6emRTNlBfcGVkODBMbHlfX2xMb0U1enc4V183Vmwtbk1VckdISC1lUjFqZTdjTFlMUS1qdnNYcFdZZlRjTEhuTGxkaGlxZ3hNRGxybUlfRFJiWk9CRmg5dkZlaw?oc=5",
+      "source_id": "gn_epc",
+      "source": "Google News: Azerbaijan EPC / FEED",
+      "category": "early_signal",
+      "buyer": null,
+      "score": 18,
+      "tier": "INFO",
+      "reasons": [
+        "sector: epc (+6)",
+        "procurement_stage: epc (+12)"
+      ],
+      "keywords": [
+        "epc"
+      ],
+      "companies": [],
+      "contractors": [],
+      "action": "Erkən siqnal: layihənin EPC podratçısını müəyyən edin və vendor list-ə müraciət edin.",
+      "action_en": "Early signal: identify the project's EPC contractor and apply for its vendor list.",
+      "source_en": "Google News: Azerbaijan EPC / FEED",
+      "deadline": null,
+      "published": "2026-11-13",
+      "first_seen": "2026-11-13T17:25:19+00:00",
+      "is_new": false,
+      "changes": [],
+      "demo": false,
+      "score10": 2,
+      "competition": "Aşağı (erkən mərhələ, tender hələ elan olunmayıb)",
+      "strategic_value": "Aşağı",
+      "revenue_potential": "Naməlum (büdcə dərc olunmayıb)",
+      "competition_en": "Low (early stage, no tender yet)",
+      "strategic_value_en": "Low",
+      "revenue_potential_en": "Unknown (budget not published)",
+      "segment": "Layihə siqnalı",
+      "signal_type": "Layihə xəbəri",
+      "zone": "intel"
+    },
+    {
+      "id": "a4c24c4d5234",
+      "title": "Dublin EPC summit offers new prospects for Azerbaijan — report by Trend’s special correspondent (VIDEO) - Trend News Agency",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mV3p0RUFxWTBYZWhrclBqUGJVNnFKMDNLNS1haWxJTWg5UTlXaks2Zlo4cUxFVVlHdW1KV0dkSTh3TndTZlZUSnRRMzlEVWtzdWlPUnNGbw?oc=5",
       "source_id": "gn_awards",
       "source": "Google News: contract award / EPC / FEED (Azərbaycan, Xəzər)",
       "category": "early_signal",
@@ -1664,9 +1579,9 @@ window.__RADAR__ = {
       "action_en": "Early signal: identify the project's EPC contractor and apply for its vendor list.",
       "source_en": "Google News: contract award / EPC / FEED (Azerbaijan, Caspian)",
       "deadline": null,
-      "published": "2026-11-13",
-      "first_seen": "2026-12-03T12:07:51+00:00",
-      "is_new": true,
+      "published": "2026-11-12",
+      "first_seen": "2026-11-12T17:47:12+00:00",
+      "is_new": false,
       "changes": [],
       "demo": false,
       "score10": 2,
@@ -1720,11 +1635,11 @@ window.__RADAR__ = {
       "zone": "news"
     },
     {
-      "id": "2cc4e7ae0160",
-      "title": "Dublin EPC Summit highlights Azerbaijan's growing role in European agenda - Report.az",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVjlkeUFHbGpicWJkdnFYUmpkY3BiSHlGTGZnOXJac1NBcVFHd2Y2LVlFS1g1OUw2eW1yaER3S3dBWFlSYktOS3ZHV0l6emRTNlBfcGVkODBMbHlfX2xMb0U1enc4V183Vmwtbk1VckdISC1lUjFqZTdjTFlMUS1qdnNYcFdZZlRjTEhuTGxkaGlxZ3hNRGxybUlfRFJiWk9CRmg5dkZlaw?oc=5",
-      "source_id": "gn_epc",
-      "source": "Google News: Azerbaijan EPC / FEED",
+      "id": "e597c3c106aa",
+      "title": "Plenković: Azerbaijan-hosted EPC summit will be an important contribution to European cooperation – Exclusive - Report.az",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSlhjMF9GMWxxWUl0R2xsUmxWVnlQbmw1dzVxM0dERVppQ1lBdVZZNzFpdGpxUDFkaGx3Y0ZmMW4ybWZmR3FDRExRcll0VjlMSHhqUFNBNmRxeFQ3dDFkN0Myb25hV3ZtMTRaMzF0LW5ZLWVYN1g1cVBKTGRVMExQZzFaME5QU1k4M2wzNDVsWmxpNmZ0YkVxRGFQWnJHTDIxQmlLc015bXM5MXd1a3NfTVp3cWxIeGVIeHY5VVkwTzcybkR4TTAtN2dyU2xHWjktVjVJSHFFd3B3VGs?oc=5",
+      "source_id": "gn_awards",
+      "source": "Google News: contract award / EPC / FEED (Azərbaycan, Xəzər)",
       "category": "early_signal",
       "buyer": null,
       "score": 18,
@@ -1740,10 +1655,10 @@ window.__RADAR__ = {
       "contractors": [],
       "action": "Erkən siqnal: layihənin EPC podratçısını müəyyən edin və vendor list-ə müraciət edin.",
       "action_en": "Early signal: identify the project's EPC contractor and apply for its vendor list.",
-      "source_en": "Google News: Azerbaijan EPC / FEED",
+      "source_en": "Google News: contract award / EPC / FEED (Azerbaijan, Caspian)",
       "deadline": null,
       "published": "2026-11-13",
-      "first_seen": "2026-11-13T17:25:19+00:00",
+      "first_seen": "2026-12-03T12:07:51+00:00",
       "is_new": false,
       "changes": [],
       "demo": false,
@@ -2706,9 +2621,9 @@ window.__RADAR__ = {
       "source_en": "SOCAR procurement notices",
       "id": "socar_tenders",
       "fetched": 30,
-      "relevant": 0,
+      "relevant": 1,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "GlobalTenders - Azerbaijan Oil & Gas",
@@ -2717,25 +2632,25 @@ window.__RADAR__ = {
       "fetched": 20,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Trend Tenders bölməsi",
       "source_en": "Trend Tenders section",
       "id": "trend_tenders",
-      "fetched": 182,
+      "fetched": 181,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "ADSEA elanları (satınalma, EOI)",
       "source_en": "ADSEA announcements (procurement, EOI)",
       "id": "adsea_elanlar",
       "fetched": 9,
-      "relevant": 2,
+      "relevant": 1,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "bp Azerbaijan xəbərləri (press-reliz)",
@@ -2744,25 +2659,25 @@ window.__RADAR__ = {
       "fetched": 11,
       "relevant": 2,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Google News: Azerbaijan EPC / FEED",
       "source_en": "Google News: Azerbaijan EPC / FEED",
       "id": "gn_epc",
-      "fetched": 28,
-      "relevant": 2,
+      "fetched": 49,
+      "relevant": 4,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Google News: SOCAR tender / contract",
       "source_en": "Google News: SOCAR tender / contract",
       "id": "gn_socar",
-      "fetched": 25,
+      "fetched": 24,
       "relevant": 2,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Google News: bp Azerbaijan projects",
@@ -2771,43 +2686,43 @@ window.__RADAR__ = {
       "fetched": 31,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Google News: EPC / fabrikasiya podratçıları",
       "source_en": "Google News: EPC / fabrication contractors",
       "id": "gn_contractors",
-      "fetched": 2,
+      "fetched": 6,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Google News: servis şirkətləri və operatorlar",
       "source_en": "Google News: service companies and operators",
       "id": "gn_service",
-      "fetched": 32,
-      "relevant": 1,
+      "fetched": 72,
+      "relevant": 2,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Google News: SOCAR qrupu və törəmələri",
       "source_en": "Google News: SOCAR group and affiliates",
       "id": "gn_socar_group",
-      "fetched": 9,
+      "fetched": 17,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Google News: JOCAP, Nobel qrupu, SOCAR Upstream",
       "source_en": "Google News: JOCAP, Nobel group, SOCAR Upstream",
       "id": "gn_nobel_jocap",
-      "fetched": 5,
+      "fetched": 7,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Google News (RU dili, AZ): SOCAR tender / podrat",
@@ -2816,7 +2731,7 @@ window.__RADAR__ = {
       "fetched": 24,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Trend News (ümumi lent)",
@@ -2825,7 +2740,7 @@ window.__RADAR__ = {
       "fetched": 25,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Trend Energy bölməsi",
@@ -2834,7 +2749,7 @@ window.__RADAR__ = {
       "fetched": 160,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Offshore Energy (RSS)",
@@ -2843,7 +2758,7 @@ window.__RADAR__ = {
       "fetched": 0,
       "relevant": 0,
       "error": "RuntimeError: HTTP Error 429: Too Many Requests",
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Rigzone (RSS)",
@@ -2852,34 +2767,34 @@ window.__RADAR__ = {
       "fetched": 20,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Upstream · OGJ · Offshore Mag · Rigzone · Offshore Energy (Google News)",
       "source_en": "Upstream · OGJ · Offshore Mag · Rigzone · Offshore Energy (Google News)",
       "id": "gn_trade_press",
-      "fetched": 61,
+      "fetched": 100,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Google News: contract award / EPC / FEED (Azərbaycan, Xəzər)",
       "source_en": "Google News: contract award / EPC / FEED (Azerbaijan, Caspian)",
       "id": "gn_awards",
-      "fetched": 33,
-      "relevant": 2,
+      "fetched": 65,
+      "relevant": 3,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Google News: brownfield / turnaround / offshore maintenance / valve replacement",
       "source_en": "Google News: brownfield / turnaround / offshore maintenance / valve replacement",
       "id": "gn_brownfield",
-      "fetched": 19,
+      "fetched": 25,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Google News: pipeline expansion / refinery upgrade / compression",
@@ -2888,7 +2803,7 @@ window.__RADAR__ = {
       "fetched": 24,
       "relevant": 3,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Azfen xəbərləri",
@@ -2897,7 +2812,7 @@ window.__RADAR__ = {
       "fetched": 10,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "Baku Shipyard xəbərləri",
@@ -2906,16 +2821,16 @@ window.__RADAR__ = {
       "fetched": 0,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "SOCAR-KBR xəbər və tender elanları",
       "source_en": "SOCAR-KBR news and tender notices",
       "id": "socarkbr_blogs",
-      "fetched": 1,
+      "fetched": 0,
       "relevant": 0,
-      "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "error": "RuntimeError: <urlopen error timed out>",
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "World Bank satınalma (Azərbaycan)",
@@ -2924,7 +2839,7 @@ window.__RADAR__ = {
       "fetched": 37,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "EBRD ECEPP satınalma (Azərbaycan)",
@@ -2933,7 +2848,7 @@ window.__RADAR__ = {
       "fetched": 32,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "etender.gov.az (dövlət satınalma portalı)",
@@ -2978,7 +2893,7 @@ window.__RADAR__ = {
       "fetched": 31,
       "relevant": 12,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     },
     {
       "source": "AICC Caspian (asset integrity, corrosion)",
@@ -2987,7 +2902,7 @@ window.__RADAR__ = {
       "fetched": 1,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-03T12:07:51+00:00"
+      "at": "2026-12-04T04:55:00+00:00"
     }
   ],
   "companies": [
@@ -6561,13 +6476,13 @@ window.__RADAR__ = {
       {
         "company": "SOCAR",
         "role": "soc",
-        "n": 12,
-        "total_azn": 109711357,
+        "n": 11,
+        "total_azn": 109396357,
         "suspect": 0,
-        "open_share": 50,
+        "open_share": 45,
         "fit": 0,
         "equipment": 3,
-        "first": "2025-07-21",
+        "first": "2025-10-27",
         "last": "2026-10-27",
         "expiring": 5,
         "suppliers": [
@@ -6587,11 +6502,6 @@ window.__RADAR__ = {
             "amount": 471207.39
           },
           {
-            "name": "“AZƏRMAŞ PARK” MƏHDUD MƏSULİYYƏTLİ CƏMİYYƏTİ",
-            "n": 1,
-            "amount": 315000.0
-          },
-          {
             "name": "\"MARZ” MMC",
             "n": 1,
             "amount": 259600.0
@@ -6600,12 +6510,17 @@ window.__RADAR__ = {
             "name": "VVood Store Group MMC",
             "n": 1,
             "amount": 212400.0
+          },
+          {
+            "name": "\"GLOBAL STATIONERY OFFICE\" Məhdud Məsuliyyətli Cəmiyyəti",
+            "n": 1,
+            "amount": 79336.12
           }
         ],
         "units": [
           {
             "name": "AZƏRBAYCAN RESPUBLİKASI FÖVQƏLADƏ HALLAR NAZİRLİYİ DÖVLƏT YANĞINDAN MÜHAFİZƏ XİDMƏTİNİN AZƏRBAYCAN DÖVLƏT NEFT ŞİRKƏTİ OBYEKTLƏRİ ÜZRƏ YANĞINDAN MÜHAFİZƏ İDARƏSİ",
-            "n": 12
+            "n": 11
           }
         ],
         "recent": [
@@ -6795,28 +6710,11 @@ window.__RADAR__ = {
             "url": "https://etender.gov.az/main/competition/detail/336685",
             "relevance": "other",
             "product_fit": []
-          },
-          {
-            "id": "e5c71398cf26",
-            "title": "Xidməti minik avtomobillərinin satınalınması",
-            "buyer": "AZƏRBAYCAN RESPUBLİKASI FÖVQƏLADƏ HALLAR NAZİRLİYİ DÖVLƏT YANĞINDAN MÜHAFİZƏ XİDMƏTİNİN AZƏRBAYCAN DÖVLƏT NEFT ŞİRKƏTİ OBYEKTLƏRİ ÜZRƏ YANĞINDAN MÜHAFİZƏ İDARƏSİ",
-            "company": "SOCAR",
-            "role": "soc",
-            "winner": "“AZƏRMAŞ PARK” MƏHDUD MƏSULİYYƏTLİ CƏMİYYƏTİ",
-            "amount": 315000,
-            "currency": "AZN",
-            "contract_date": "2025-07-21",
-            "expire_date": "2025-12-30",
-            "issued": "2025-10-29",
-            "tender_type": "Açıq Tender",
-            "url": "https://etender.gov.az/main/competition/detail/330277",
-            "relevance": "other",
-            "product_fit": []
           }
         ]
       }
     ],
-    "contracts": 64,
+    "contracts": 63,
     "deep_at": "2026-10-27",
     "lead_days": 90
   }
