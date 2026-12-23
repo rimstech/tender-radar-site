@@ -1,5 +1,5 @@
 window.__RADAR__ = {
-  "generated_at": "2026-12-23T11:04:26+00:00",
+  "generated_at": "2026-12-23T16:55:37+00:00",
   "demo": false,
   "profile": {
     "company": "Portfolio",
@@ -698,9 +698,9 @@ window.__RADAR__ = {
       "zone": "news"
     },
     {
-      "id": "7df7203f5b59",
-      "title": "Милли Меджлис ратифицировал контракт между SOCAR и ExxonMobil - Report.az",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3Vqd3JqTE9jZS1ncDF0SnFtbzVVYmVEbEtZOWtiak9DUktWbTJpWWZWRmRPYkptX3M5UnZkUV9iYnRob0daTElNVlJwZVBibzdscnZROW1OdDZLWU1jckNPWmcwTTd5Um5IdDZTNnVLUFZwbE54LVFXSk9xVy1sUnZ5WE42QmE2NTBWQm80aW1Bd29ucDhVQWJmUExkUQ?oc=5",
+      "id": "1859f68c7cdd",
+      "title": "Милли Меджлис ратифицировал контракт между SOCAR и ExxonMobil - 1News.az",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFVvOWFLLTRKbDdtRnVJX0F3X2MyMjJlODJGOTRFUmwtUFYzckJ5dDcxR1g2MXFiNndKWE9BZEl4R2F5RHRLeXZLMTZZN1dyeHNzRmhSNS1yUmV2dVNaeTR0eTNoWS1ndVpQQ3ZLSEN5Yy1vaEpVY2JjaGZsa051VkQxQ2tFRFQyRmoyNENKVWJIc1Vob0hPdUVFWnlTTXB1djhNQ2dZTQ?oc=5",
       "source_id": "gn_az",
       "source": "Google News (RU dili, AZ): SOCAR tender / podrat",
       "category": "early_signal",
@@ -1546,8 +1546,8 @@ window.__RADAR__ = {
       "id": "90365c2c23cd",
       "title": "SOCAR's Italian expansion and TAP's next phase put Azerbaijan at heart of Europe's energy security - AzerNews",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qQWI2a2hYOHJWXzRSMWJvYTJ0S0lUeTRRTHQybFZQbVdsUERsOVg5MkhuX1VKajA0MkUyNDRmdlFobjhqM1pKa2NjOFc3N0lQSXc5dDVaMA?oc=5",
-      "source_id": "gn_service",
-      "source": "Google News: servis şirkətləri və operatorlar",
+      "source_id": "gn_bp",
+      "source": "Google News: bp Azerbaijan projects",
       "category": "early_signal",
       "buyer": null,
       "score": 28,
@@ -1569,7 +1569,7 @@ window.__RADAR__ = {
       "contractors": [],
       "action": "Erkən siqnal: SOCAR layihəsinin EPC podratçısını müəyyən edib vendor list-ə müraciət edin.",
       "action_en": "Early signal: identify the EPC contractor of the SOCAR project and apply for its vendor list.",
-      "source_en": "Google News: service companies and operators",
+      "source_en": "Google News: bp Azerbaijan projects",
       "deadline": null,
       "published": "2026-11-24",
       "first_seen": "2026-11-25T13:45:27+00:00",
@@ -3684,7 +3684,7 @@ window.__RADAR__ = {
       "fetched": 30,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "GlobalTenders - Azerbaijan Oil & Gas",
@@ -3693,7 +3693,7 @@ window.__RADAR__ = {
       "fetched": 20,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Trend Tenders bölməsi",
@@ -3702,7 +3702,7 @@ window.__RADAR__ = {
       "fetched": 184,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "ADSEA elanları (satınalma, EOI)",
@@ -3711,7 +3711,7 @@ window.__RADAR__ = {
       "fetched": 9,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "bp Azerbaijan xəbərləri (press-reliz)",
@@ -3720,34 +3720,34 @@ window.__RADAR__ = {
       "fetched": 13,
       "relevant": 3,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Google News: Azerbaijan EPC / FEED",
       "source_en": "Google News: Azerbaijan EPC / FEED",
       "id": "gn_epc",
-      "fetched": 35,
-      "relevant": 7,
+      "fetched": 36,
+      "relevant": 6,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Google News: SOCAR tender / contract",
       "source_en": "Google News: SOCAR tender / contract",
       "id": "gn_socar",
-      "fetched": 56,
+      "fetched": 57,
       "relevant": 9,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Google News: bp Azerbaijan projects",
       "source_en": "Google News: bp Azerbaijan projects",
       "id": "gn_bp",
-      "fetched": 59,
-      "relevant": 1,
+      "fetched": 62,
+      "relevant": 2,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Google News: EPC / fabrikasiya podratçıları",
@@ -3756,25 +3756,25 @@ window.__RADAR__ = {
       "fetched": 5,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Google News: servis şirkətləri və operatorlar",
       "source_en": "Google News: service companies and operators",
       "id": "gn_service",
       "fetched": 66,
-      "relevant": 3,
+      "relevant": 2,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Google News: SOCAR qrupu və törəmələri",
       "source_en": "Google News: SOCAR group and affiliates",
       "id": "gn_socar_group",
-      "fetched": 21,
+      "fetched": 25,
       "relevant": 3,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Google News: JOCAP, Nobel qrupu, SOCAR Upstream",
@@ -3783,16 +3783,16 @@ window.__RADAR__ = {
       "fetched": 4,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Google News (RU dili, AZ): SOCAR tender / podrat",
       "source_en": "Google News (Russian, AZ): SOCAR tenders / contractors",
       "id": "gn_az",
       "fetched": 66,
-      "relevant": 5,
+      "relevant": 4,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Trend News (ümumi lent)",
@@ -3801,7 +3801,7 @@ window.__RADAR__ = {
       "fetched": 25,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Trend Energy bölməsi",
@@ -3810,7 +3810,7 @@ window.__RADAR__ = {
       "fetched": 160,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Offshore Energy (RSS)",
@@ -3819,7 +3819,7 @@ window.__RADAR__ = {
       "fetched": 0,
       "relevant": 0,
       "error": "RuntimeError: HTTP Error 429: Too Many Requests",
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Rigzone (RSS)",
@@ -3828,25 +3828,25 @@ window.__RADAR__ = {
       "fetched": 20,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Upstream · OGJ · Offshore Mag · Rigzone · Offshore Energy (Google News)",
       "source_en": "Upstream · OGJ · Offshore Mag · Rigzone · Offshore Energy (Google News)",
       "id": "gn_trade_press",
-      "fetched": 58,
+      "fetched": 59,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Google News: contract award / EPC / FEED (Azərbaycan, Xəzər)",
       "source_en": "Google News: contract award / EPC / FEED (Azerbaijan, Caspian)",
       "id": "gn_awards",
-      "fetched": 68,
+      "fetched": 71,
       "relevant": 9,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Google News: brownfield / turnaround / offshore maintenance / valve replacement",
@@ -3855,7 +3855,7 @@ window.__RADAR__ = {
       "fetched": 40,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Google News: pipeline expansion / refinery upgrade / compression",
@@ -3864,7 +3864,7 @@ window.__RADAR__ = {
       "fetched": 10,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Azfen xəbərləri",
@@ -3873,7 +3873,7 @@ window.__RADAR__ = {
       "fetched": 10,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "Baku Shipyard xəbərləri",
@@ -3882,7 +3882,7 @@ window.__RADAR__ = {
       "fetched": 0,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "SOCAR-KBR xəbər və tender elanları",
@@ -3891,7 +3891,7 @@ window.__RADAR__ = {
       "fetched": 1,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "World Bank satınalma (Azərbaycan)",
@@ -3900,7 +3900,7 @@ window.__RADAR__ = {
       "fetched": 35,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "EBRD ECEPP satınalma (Azərbaycan)",
@@ -3909,7 +3909,7 @@ window.__RADAR__ = {
       "fetched": 32,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "etender.gov.az (dövlət satınalma portalı)",
@@ -3954,16 +3954,16 @@ window.__RADAR__ = {
       "fetched": 32,
       "relevant": 12,
       "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "at": "2026-12-23T16:55:37+00:00"
     },
     {
       "source": "AICC Caspian (asset integrity, corrosion)",
       "source_en": "AICC Caspian (asset integrity, corrosion)",
       "id": "aicc",
-      "fetched": 1,
-      "relevant": 1,
-      "error": null,
-      "at": "2026-12-23T11:04:26+00:00"
+      "fetched": 0,
+      "relevant": 0,
+      "error": "RuntimeError: HTTP Error 503: Service Temporarily Unavailable",
+      "at": "2026-12-23T16:55:37+00:00"
     }
   ],
   "companies": [
@@ -5957,27 +5957,6 @@ window.__RADAR__ = {
       "relevance": "other",
       "source_id": "iteca",
       "tba": false
-    },
-    {
-      "title": "AICC Caspian: Asset Integrity, Corrosion & Coatings Conference & Showcase",
-      "start": "2025-12-09",
-      "end": "2025-12-11",
-      "dates_text": "",
-      "url": "https://www.aicccaspian.com/",
-      "organizer": "Aldrich Energy",
-      "venue": "Baku",
-      "ticket": "https://www.aicccaspian.com/visitor-registration/",
-      "stand": "https://www.aicccaspian.com/become-an-exhibitor/",
-      "delegate": "https://www.aicccaspian.com/delegate-registration/",
-      "sponsor": "https://www.aicccaspian.com/sponsorship-enquiry/",
-      "id": "83e153673d",
-      "tags": [
-        "integrity",
-        "oil_gas"
-      ],
-      "relevance": "core",
-      "source_id": "aicc",
-      "tba": true
     }
   ],
   "buyer_intel": {
