@@ -1,5 +1,5 @@
 window.__RADAR__ = {
-  "generated_at": "2026-12-30T17:22:16+00:00",
+  "generated_at": "2026-12-31T11:47:07+00:00",
   "demo": false,
   "profile": {
     "company": "Portfolio",
@@ -126,60 +126,6 @@ window.__RADAR__ = {
       "zone": "news"
     },
     {
-      "id": "20a08eac2156",
-      "title": "Fluor wins SOCAR contract for new refinery and petrochemical project in Azerbaijan - Indian Chemical News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWlNiTld3ckV6alRWQ0Q1UlpHNlJiTHJTaWNMY3dDX1o4VU5lX0dqejJ0Rm8tRk9ORzd5Zm5QZC1JMGp4MElFMkYyZFBwVW1wNVlDeTc0UmhxSnVZRDRnVDQzMVVfOU9YYmxFejk3Q0tXT2pvUG1rTmFUZ3RXNWdBVjNxeU5PMDBRS3dfaEljTGZOcnEyMTZnQ3ZYVTdkOE5BS0tjVVVHWno1M2VHZFNDM25JdzFtR0hJdHEwdWZmQm5fVTQ2U0HSAcwBQVVfeXFMT3FSa2Y2SWJEaW9ZRFlkVkdCQjV2LUtRbnBZMmY0MnkzR2dTRjAxTEhBcFNCS1hYX3lkQjItYWxXNkhHbVZZQ0NSb19hSUpDdGtqaXRlU3dUVTkxTTRDN1QzU2JNM2M2cXNuQTlDeng3bWJPcVAtQUJ3LUVYLTlTazJuQWFjd2hUNnJaVnYtN29VbjhuZ1ktaGpUd0xPdXZ5WnVLT2h6SkY1LUREV2lWejVBV20wendmem1OR2M4V1dCNTVBVHlTTEhJR3l0?oc=5",
-      "source_id": "gn_socar",
-      "source": "Google News: SOCAR tender / contract",
-      "category": "early_signal",
-      "buyer": null,
-      "score": 50,
-      "tier": "WARM",
-      "reasons": [
-        "sector: petrochemical, refinery, socar (+10)",
-        "procurement_stage: contract (+12)",
-        "şirkət: SOCAR, Fluor (+16)",
-        "EPC award/FEED siqnalı (+12)"
-      ],
-      "keywords": [
-        "petrochemical",
-        "refinery",
-        "socar"
-      ],
-      "companies": [
-        {
-          "name": "SOCAR",
-          "role": "soc"
-        },
-        {
-          "name": "Fluor",
-          "role": "epc"
-        }
-      ],
-      "contractors": [
-        "Fluor"
-      ],
-      "action": "Erkən siqnal: Fluor ilə əlaqə qurun, vendor list / MTO mərhələsinə girin.",
-      "action_en": "Early signal: contact Fluor, get onto the vendor list / MTO stage.",
-      "source_en": "Google News: SOCAR tender / contract",
-      "deadline": null,
-      "published": "2026-12-18",
-      "first_seen": "2026-12-18T10:12:42+00:00",
-      "is_new": false,
-      "changes": [],
-      "demo": false,
-      "score10": 5,
-      "competition": "Aşağı (erkən mərhələ, tender hələ elan olunmayıb)",
-      "strategic_value": "Yüksək (operator + EPC)",
-      "revenue_potential": "Potensial yüksək (layihə səviyyəsi, büdcə məlum deyil)",
-      "competition_en": "Low (early stage, no tender yet)",
-      "strategic_value_en": "High (operator + EPC)",
-      "revenue_potential_en": "Potentially high (project level, budget unknown)",
-      "segment": "Layihə siqnalı",
-      "signal_type": "Layihə xəbəri",
-      "zone": "news"
-    },
-    {
       "id": "429d15830643",
       "title": "Fluor wins project management contract for SOCAR’s 6.5 million tpa Sumgayit refinery - Oil & Gas Middle East",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Uemg1dFZFTlhlVGFfQ0ZsQ2lBZHZiRTJsMTl2QkdfTV9yY3FhTDBzYVBLX0tOQnh3SWRRZGhDMmZvT3FlLXUzaXFCcmJpMldiOVlWaVVpeklfTEttMWc5U1AwV2lvQ0RsX3ExRElNOXA3QQ?oc=5",
@@ -219,6 +165,60 @@ window.__RADAR__ = {
       "deadline": null,
       "published": "2026-12-17",
       "first_seen": "2026-12-17T10:42:27+00:00",
+      "is_new": false,
+      "changes": [],
+      "demo": false,
+      "score10": 5,
+      "competition": "Aşağı (erkən mərhələ, tender hələ elan olunmayıb)",
+      "strategic_value": "Yüksək (operator + EPC)",
+      "revenue_potential": "Potensial yüksək (layihə səviyyəsi, büdcə məlum deyil)",
+      "competition_en": "Low (early stage, no tender yet)",
+      "strategic_value_en": "High (operator + EPC)",
+      "revenue_potential_en": "Potentially high (project level, budget unknown)",
+      "segment": "Layihə siqnalı",
+      "signal_type": "Layihə xəbəri",
+      "zone": "news"
+    },
+    {
+      "id": "20a08eac2156",
+      "title": "Fluor wins SOCAR contract for new refinery and petrochemical project in Azerbaijan - Indian Chemical News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWlNiTld3ckV6alRWQ0Q1UlpHNlJiTHJTaWNMY3dDX1o4VU5lX0dqejJ0Rm8tRk9ORzd5Zm5QZC1JMGp4MElFMkYyZFBwVW1wNVlDeTc0UmhxSnVZRDRnVDQzMVVfOU9YYmxFejk3Q0tXT2pvUG1rTmFUZ3RXNWdBVjNxeU5PMDBRS3dfaEljTGZOcnEyMTZnQ3ZYVTdkOE5BS0tjVVVHWno1M2VHZFNDM25JdzFtR0hJdHEwdWZmQm5fVTQ2U0HSAcwBQVVfeXFMT3FSa2Y2SWJEaW9ZRFlkVkdCQjV2LUtRbnBZMmY0MnkzR2dTRjAxTEhBcFNCS1hYX3lkQjItYWxXNkhHbVZZQ0NSb19hSUpDdGtqaXRlU3dUVTkxTTRDN1QzU2JNM2M2cXNuQTlDeng3bWJPcVAtQUJ3LUVYLTlTazJuQWFjd2hUNnJaVnYtN29VbjhuZ1ktaGpUd0xPdXZ5WnVLT2h6SkY1LUREV2lWejVBV20wendmem1OR2M4V1dCNTVBVHlTTEhJR3l0?oc=5",
+      "source_id": "gn_socar",
+      "source": "Google News: SOCAR tender / contract",
+      "category": "early_signal",
+      "buyer": null,
+      "score": 50,
+      "tier": "WARM",
+      "reasons": [
+        "sector: petrochemical, refinery, socar (+10)",
+        "procurement_stage: contract (+12)",
+        "şirkət: SOCAR, Fluor (+16)",
+        "EPC award/FEED siqnalı (+12)"
+      ],
+      "keywords": [
+        "petrochemical",
+        "refinery",
+        "socar"
+      ],
+      "companies": [
+        {
+          "name": "SOCAR",
+          "role": "soc"
+        },
+        {
+          "name": "Fluor",
+          "role": "epc"
+        }
+      ],
+      "contractors": [
+        "Fluor"
+      ],
+      "action": "Erkən siqnal: Fluor ilə əlaqə qurun, vendor list / MTO mərhələsinə girin.",
+      "action_en": "Early signal: contact Fluor, get onto the vendor list / MTO stage.",
+      "source_en": "Google News: SOCAR tender / contract",
+      "deadline": null,
+      "published": "2026-12-18",
+      "first_seen": "2026-12-18T10:12:42+00:00",
       "is_new": false,
       "changes": [],
       "demo": false,
@@ -1352,51 +1352,6 @@ window.__RADAR__ = {
       "zone": "intel"
     },
     {
-      "id": "fc7c7ea179c6",
-      "title": "SOCAR Türkiye объявила тендер на аренду танкеров для перевозки нефтепродуктов - Trend - Новости Азербайджана. Турция, Иран, Центральна Азия",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ucnl5MElnak9EOUJ1ZENSZkQ4M0tnNVQyTVhObWRDQy0yaWctRFltTUt1Z2tyZ3JkM2FDR29QVVAzTmdkeU50a2ZBc25ndUprNXZ1SXVR?oc=5",
-      "source_id": "gn_az",
-      "source": "Google News (RU dili, AZ): SOCAR tender / podrat",
-      "category": "early_signal",
-      "buyer": null,
-      "score": 28,
-      "tier": "WATCH",
-      "reasons": [
-        "sector: socar (+6)",
-        "procurement_stage: тендер (+12)",
-        "şirkət: SOCAR (+10)"
-      ],
-      "keywords": [
-        "socar"
-      ],
-      "companies": [
-        {
-          "name": "SOCAR",
-          "role": "soc"
-        }
-      ],
-      "contractors": [],
-      "action": "Erkən siqnal: SOCAR layihəsinin EPC podratçısını müəyyən edib vendor list-ə müraciət edin.",
-      "action_en": "Early signal: identify the EPC contractor of the SOCAR project and apply for its vendor list.",
-      "source_en": "Google News (Russian, AZ): SOCAR tenders / contractors",
-      "deadline": null,
-      "published": "2026-12-10",
-      "first_seen": "2026-12-10T19:04:54+00:00",
-      "is_new": false,
-      "changes": [],
-      "demo": false,
-      "score10": 3,
-      "competition": "Aşağı (erkən mərhələ, tender hələ elan olunmayıb)",
-      "strategic_value": "Orta",
-      "revenue_potential": "Potensial yüksək (layihə səviyyəsi, büdcə məlum deyil)",
-      "competition_en": "Low (early stage, no tender yet)",
-      "strategic_value_en": "Medium",
-      "revenue_potential_en": "Potentially high (project level, budget unknown)",
-      "segment": "Layihə siqnalı",
-      "signal_type": "Layihə xəbəri",
-      "zone": "news"
-    },
-    {
       "id": "b2e15c7f9ba1",
       "title": "Нефты æмæ газы корпорацийы æмæ SOCAR-ы æхсæн æрдзон газы ифтонгады тыххæй ног 20-азон контракт бафыстой - 1TV.GE",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZWV2QzZiY2NVWnBHSVh0Njh2UlZkQVhpSUJDYkZpRF9fQ1dKYUdjN0hXdDBSZ1phSHI4QTBNZUx6Qm1JWTJuaFRwNnNmUHBJU0plSzA1LXdzWlFaM1d5ME1ZQXVtdWpqMFMtakgxazhXX1JkczBtLTJyTUFJaFdZLXZ5UGt6MWRjVTh3Y21ya3RXQ3dCSXlCRG1SOFg5MlRBeWFkWTV6dnY0Ui1BeUZ0X1kyZDRQenEyTFQ1R2ZBQXl3ZkNqTENhZzZFTFZreURkN0dpM2xmUWxvTGs?oc=5",
@@ -1427,6 +1382,51 @@ window.__RADAR__ = {
       "deadline": null,
       "published": "2026-12-17",
       "first_seen": "2026-12-29T17:36:58+00:00",
+      "is_new": false,
+      "changes": [],
+      "demo": false,
+      "score10": 3,
+      "competition": "Aşağı (erkən mərhələ, tender hələ elan olunmayıb)",
+      "strategic_value": "Orta",
+      "revenue_potential": "Potensial yüksək (layihə səviyyəsi, büdcə məlum deyil)",
+      "competition_en": "Low (early stage, no tender yet)",
+      "strategic_value_en": "Medium",
+      "revenue_potential_en": "Potentially high (project level, budget unknown)",
+      "segment": "Layihə siqnalı",
+      "signal_type": "Layihə xəbəri",
+      "zone": "news"
+    },
+    {
+      "id": "fc7c7ea179c6",
+      "title": "SOCAR Türkiye объявила тендер на аренду танкеров для перевозки нефтепродуктов - Trend - Новости Азербайджана. Турция, Иран, Центральна Азия",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ucnl5MElnak9EOUJ1ZENSZkQ4M0tnNVQyTVhObWRDQy0yaWctRFltTUt1Z2tyZ3JkM2FDR29QVVAzTmdkeU50a2ZBc25ndUprNXZ1SXVR?oc=5",
+      "source_id": "gn_az",
+      "source": "Google News (RU dili, AZ): SOCAR tender / podrat",
+      "category": "early_signal",
+      "buyer": null,
+      "score": 28,
+      "tier": "WATCH",
+      "reasons": [
+        "sector: socar (+6)",
+        "procurement_stage: тендер (+12)",
+        "şirkət: SOCAR (+10)"
+      ],
+      "keywords": [
+        "socar"
+      ],
+      "companies": [
+        {
+          "name": "SOCAR",
+          "role": "soc"
+        }
+      ],
+      "contractors": [],
+      "action": "Erkən siqnal: SOCAR layihəsinin EPC podratçısını müəyyən edib vendor list-ə müraciət edin.",
+      "action_en": "Early signal: identify the EPC contractor of the SOCAR project and apply for its vendor list.",
+      "source_en": "Google News (Russian, AZ): SOCAR tenders / contractors",
+      "deadline": null,
+      "published": "2026-12-10",
+      "first_seen": "2026-12-10T19:04:54+00:00",
       "is_new": false,
       "changes": [],
       "demo": false,
@@ -2663,6 +2663,56 @@ window.__RADAR__ = {
       "zone": "news"
     },
     {
+      "id": "2fe72fbf278e",
+      "title": "bp, SOCAR Agree on US Natural Gas Development in Louisiana and Texas - Egypt Oil & Gas",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFBydC1faXJxQmFfRFpFdDFrbFA2Mm1LNGRTXzJ2YXVJcy16ZDdnNFgxOEdKeGNwVUNCS2xNLTVDOUZRT2R3YjZnVk12bTZyeE0wQ2o0Y0toLVVwd1RySm1JVHk0ZGVNYlJTSGVoNVJacDBjLXZ0MUduZTMzeVFPbnlpdjRDMzlwbWRsZkNxeEFHUTRqWF9lMTJ0TWRFMzQ?oc=5",
+      "source_id": "gn_bp",
+      "source": "Google News: bp Azerbaijan projects",
+      "category": "early_signal",
+      "buyer": null,
+      "score": 12,
+      "tier": "INFO",
+      "reasons": [
+        "sector: natural gas, oil & gas, socar (+10)",
+        "şirkət: bp (AIOC/BTC/SCP/Shah Deniz), SOCAR (+14)"
+      ],
+      "keywords": [
+        "natural gas",
+        "oil & gas",
+        "socar"
+      ],
+      "companies": [
+        {
+          "name": "bp (AIOC/BTC/SCP/Shah Deniz)",
+          "role": "operator"
+        },
+        {
+          "name": "SOCAR",
+          "role": "soc"
+        }
+      ],
+      "contractors": [],
+      "action": "Erkən siqnal: bp (AIOC/BTC/SCP/Shah Deniz), SOCAR layihəsinin EPC podratçısını müəyyən edib vendor list-ə müraciət edin.",
+      "action_en": "Early signal: identify the EPC contractor of the bp (AIOC/BTC/SCP/Shah Deniz), SOCAR project and apply for its vendor list.",
+      "source_en": "Google News: bp Azerbaijan projects",
+      "deadline": null,
+      "published": "2026-12-14",
+      "first_seen": "2026-12-14T20:15:02+00:00",
+      "is_new": false,
+      "changes": [],
+      "demo": false,
+      "score10": 1,
+      "competition": "Aşağı (erkən mərhələ, tender hələ elan olunmayıb)",
+      "strategic_value": "Orta",
+      "revenue_potential": "Potensial yüksək (layihə səviyyəsi, büdcə məlum deyil)",
+      "competition_en": "Low (early stage, no tender yet)",
+      "strategic_value_en": "Medium",
+      "revenue_potential_en": "Potentially high (project level, budget unknown)",
+      "segment": "Layihə siqnalı",
+      "signal_type": "Layihə xəbəri",
+      "zone": "news"
+    },
+    {
       "id": "b8dd099c6b00",
       "title": "BP Strikes U.S. Shale Gas Deal With Azerbaijan's SOCAR - Crude Oil Prices Today | OilPrice.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZERaSjNYTEMyV050ODVtWHhvYzk0cElnbkJqbEl2aWRMZ3dXZWNJTWF4dHVuZ2ZPemFDRnR2dC1mZC15Tjl5U1NPcVdRZFhaWmNlaUs3YzJHNjdIZ1htU2hxSVFKNzBQZnc4VFVJaTRVYno0U2NJdnhoWlZWYWotU05Xd2RfZUU3OUsxYlQ2bnY1WUxM0gGaAUFVX3lxTE5zSEltdE1UVmRLaG1jYVpYWGhsVVdrZWhQempBQUVZSnEtVEpuVzdnZ3hpUWZwdHNUend3RU5jQndDNEpEQmlUMXI1azlOd3QwcTA4VDhBdmczVTh4eENGenlSbmpVaFY1T0tfLW1hdnlVY2VWQVNVVkROX1lxZlRNMlVvMnlDYkwwcWk0czhUc1BYMmhSNnFjMHc?oc=5",
@@ -2968,56 +3018,6 @@ window.__RADAR__ = {
       "zone": "news"
     },
     {
-      "id": "2fe72fbf278e",
-      "title": "bp, SOCAR Agree on US Natural Gas Development in Louisiana and Texas - Egypt Oil & Gas",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFBydC1faXJxQmFfRFpFdDFrbFA2Mm1LNGRTXzJ2YXVJcy16ZDdnNFgxOEdKeGNwVUNCS2xNLTVDOUZRT2R3YjZnVk12bTZyeE0wQ2o0Y0toLVVwd1RySm1JVHk0ZGVNYlJTSGVoNVJacDBjLXZ0MUduZTMzeVFPbnlpdjRDMzlwbWRsZkNxeEFHUTRqWF9lMTJ0TWRFMzQ?oc=5",
-      "source_id": "gn_bp",
-      "source": "Google News: bp Azerbaijan projects",
-      "category": "early_signal",
-      "buyer": null,
-      "score": 12,
-      "tier": "INFO",
-      "reasons": [
-        "sector: natural gas, oil & gas, socar (+10)",
-        "şirkət: bp (AIOC/BTC/SCP/Shah Deniz), SOCAR (+14)"
-      ],
-      "keywords": [
-        "natural gas",
-        "oil & gas",
-        "socar"
-      ],
-      "companies": [
-        {
-          "name": "bp (AIOC/BTC/SCP/Shah Deniz)",
-          "role": "operator"
-        },
-        {
-          "name": "SOCAR",
-          "role": "soc"
-        }
-      ],
-      "contractors": [],
-      "action": "Erkən siqnal: bp (AIOC/BTC/SCP/Shah Deniz), SOCAR layihəsinin EPC podratçısını müəyyən edib vendor list-ə müraciət edin.",
-      "action_en": "Early signal: identify the EPC contractor of the bp (AIOC/BTC/SCP/Shah Deniz), SOCAR project and apply for its vendor list.",
-      "source_en": "Google News: bp Azerbaijan projects",
-      "deadline": null,
-      "published": "2026-12-14",
-      "first_seen": "2026-12-14T20:15:02+00:00",
-      "is_new": false,
-      "changes": [],
-      "demo": false,
-      "score10": 1,
-      "competition": "Aşağı (erkən mərhələ, tender hələ elan olunmayıb)",
-      "strategic_value": "Orta",
-      "revenue_potential": "Potensial yüksək (layihə səviyyəsi, büdcə məlum deyil)",
-      "competition_en": "Low (early stage, no tender yet)",
-      "strategic_value_en": "Medium",
-      "revenue_potential_en": "Potentially high (project level, budget unknown)",
-      "segment": "Layihə siqnalı",
-      "signal_type": "Layihə xəbəri",
-      "zone": "news"
-    },
-    {
       "id": "c78d547698ac",
       "title": "SOCAR выбрала американскую Fluor для строительства нового НПЗ - Vesti.az",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFJ4RHMzMERWNjN6Y2o3TzNmWjR4ZDJ4bGkxXzRsMXNYaDFiSHY1NFBGc1FMOWlVSXJJTkgtYXNmdm41cUZyWGZIcFZ0X2djYU4yWVIwbUdxNTd6YVFiN18zVHM3VEYzdGNsZ2dDSzNidEpwdjlQbzRpSUpLZ0U5MXE5X2xHM2U4bUhXSk5tbGszdnNVTmotNUw3U3E?oc=5",
@@ -3127,7 +3127,7 @@ window.__RADAR__ = {
       "fetched": 30,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "GlobalTenders - Azerbaijan Oil & Gas",
@@ -3136,16 +3136,16 @@ window.__RADAR__ = {
       "fetched": 20,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Trend Tenders bölməsi",
       "source_en": "Trend Tenders section",
       "id": "trend_tenders",
-      "fetched": 182,
+      "fetched": 179,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "ADSEA elanları (satınalma, EOI)",
@@ -3154,7 +3154,7 @@ window.__RADAR__ = {
       "fetched": 9,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "bp Azerbaijan xəbərləri (press-reliz)",
@@ -3163,61 +3163,61 @@ window.__RADAR__ = {
       "fetched": 13,
       "relevant": 3,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Google News: Azerbaijan EPC / FEED",
       "source_en": "Google News: Azerbaijan EPC / FEED",
       "id": "gn_epc",
-      "fetched": 44,
+      "fetched": 33,
       "relevant": 6,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Google News: SOCAR tender / contract",
       "source_en": "Google News: SOCAR tender / contract",
       "id": "gn_socar",
-      "fetched": 42,
-      "relevant": 5,
+      "fetched": 48,
+      "relevant": 6,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Google News: bp Azerbaijan projects",
       "source_en": "Google News: bp Azerbaijan projects",
       "id": "gn_bp",
-      "fetched": 61,
-      "relevant": 1,
+      "fetched": 54,
+      "relevant": 2,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Google News: EPC / fabrikasiya podratçıları",
       "source_en": "Google News: EPC / fabrication contractors",
       "id": "gn_contractors",
-      "fetched": 7,
+      "fetched": 6,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Google News: servis şirkətləri və operatorlar",
       "source_en": "Google News: service companies and operators",
       "id": "gn_service",
-      "fetched": 61,
+      "fetched": 58,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Google News: SOCAR qrupu və törəmələri",
       "source_en": "Google News: SOCAR group and affiliates",
       "id": "gn_socar_group",
-      "fetched": 39,
+      "fetched": 38,
       "relevant": 3,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Google News: JOCAP, Nobel qrupu, SOCAR Upstream",
@@ -3226,16 +3226,16 @@ window.__RADAR__ = {
       "fetched": 3,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Google News (RU dili, AZ): SOCAR tender / podrat",
       "source_en": "Google News (Russian, AZ): SOCAR tenders / contractors",
       "id": "gn_az",
-      "fetched": 62,
-      "relevant": 2,
+      "fetched": 59,
+      "relevant": 1,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Trend News (ümumi lent)",
@@ -3244,7 +3244,7 @@ window.__RADAR__ = {
       "fetched": 25,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Trend Energy bölməsi",
@@ -3253,7 +3253,7 @@ window.__RADAR__ = {
       "fetched": 160,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Offshore Energy (RSS)",
@@ -3262,7 +3262,7 @@ window.__RADAR__ = {
       "fetched": 0,
       "relevant": 0,
       "error": "RuntimeError: HTTP Error 429: Too Many Requests",
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Rigzone (RSS)",
@@ -3271,43 +3271,43 @@ window.__RADAR__ = {
       "fetched": 20,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Upstream · OGJ · Offshore Mag · Rigzone · Offshore Energy (Google News)",
       "source_en": "Upstream · OGJ · Offshore Mag · Rigzone · Offshore Energy (Google News)",
       "id": "gn_trade_press",
-      "fetched": 68,
+      "fetched": 70,
       "relevant": 2,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Google News: contract award / EPC / FEED (Azərbaycan, Xəzər)",
       "source_en": "Google News: contract award / EPC / FEED (Azerbaijan, Caspian)",
       "id": "gn_awards",
-      "fetched": 68,
+      "fetched": 59,
       "relevant": 6,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Google News: brownfield / turnaround / offshore maintenance / valve replacement",
       "source_en": "Google News: brownfield / turnaround / offshore maintenance / valve replacement",
       "id": "gn_brownfield",
-      "fetched": 29,
+      "fetched": 25,
       "relevant": 1,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Google News: pipeline expansion / refinery upgrade / compression",
       "source_en": "Google News: pipeline expansion / refinery upgrade / compression",
       "id": "gn_expansion",
-      "fetched": 10,
+      "fetched": 11,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Azfen xəbərləri",
@@ -3316,7 +3316,7 @@ window.__RADAR__ = {
       "fetched": 10,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "Baku Shipyard xəbərləri",
@@ -3325,7 +3325,7 @@ window.__RADAR__ = {
       "fetched": 0,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "SOCAR-KBR xəbər və tender elanları",
@@ -3334,7 +3334,7 @@ window.__RADAR__ = {
       "fetched": 1,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "World Bank satınalma (Azərbaycan)",
@@ -3343,7 +3343,7 @@ window.__RADAR__ = {
       "fetched": 35,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "EBRD ECEPP satınalma (Azərbaycan)",
@@ -3352,7 +3352,7 @@ window.__RADAR__ = {
       "fetched": 32,
       "relevant": 0,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "etender.gov.az (dövlət satınalma portalı)",
@@ -3397,7 +3397,7 @@ window.__RADAR__ = {
       "fetched": 32,
       "relevant": 12,
       "error": null,
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     },
     {
       "source": "AICC Caspian (asset integrity, corrosion)",
@@ -3406,7 +3406,7 @@ window.__RADAR__ = {
       "fetched": 0,
       "relevant": 0,
       "error": "RuntimeError: HTTP Error 503: Service Temporarily Unavailable",
-      "at": "2026-12-30T17:22:16+00:00"
+      "at": "2026-12-31T11:47:07+00:00"
     }
   ],
   "companies": [
